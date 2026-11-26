@@ -38,9 +38,6 @@ This project implements a fully digital, non-contact Ultrasonic Distance Instrum
 ```text
 de2-Ultrasonic-distance-instrument/
 ├── docs/
-│   ├── api/
-│   ├── conf.py
-│   ├── index.rst
 │   └── week1_project6_proposal.pdf
 ├── images/
 │   └── schematic.png
@@ -51,9 +48,6 @@ de2-Ultrasonic-distance-instrument/
 │   │   ├── led_matrix.py
 │   │   ├── oled_sh1106.py
 │   │   └── ultrasonic.py
-│   ├── utils/
-│   │   └── timing.py
-│   ├── config.py
 │   └── main.py
 ├── tests/
 │   ├── test_button.py
@@ -61,10 +55,8 @@ de2-Ultrasonic-distance-instrument/
 │   ├── test_matrix.py
 │   ├── test_oled.py
 │   └── test_ultrasonic.py
-├── README.md
-└── requirements.txt
+└── README.md
 ```
-
 ---
 
 ## 4. Hardware Inventory & Assumptions
