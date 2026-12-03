@@ -38,9 +38,13 @@ This project implements a fully digital, non-contact Ultrasonic Distance Instrum
 ```text
 de2-Ultrasonic-distance-instrument/
 ├── docs/
+│   ├── api/
+│   │   └── modules.rst
+│   ├── conf.py
+│   ├── index.rst
 │   └── week1_project6_proposal.pdf
 ├── images/
-│   └── schematic.png
+│   └── schematic.jpg
 ├── src/
 │   ├── drivers/
 │   │   ├── button.py
@@ -55,7 +59,9 @@ de2-Ultrasonic-distance-instrument/
 │   ├── test_matrix.py
 │   ├── test_oled.py
 │   └── test_ultrasonic.py
-└── README.md
+├── .gitignore
+├── README.md
+└── requirements.txt
 ```
 ---
 
@@ -193,8 +199,20 @@ https://github.com/user-attachments/assets/05b2722d-cd5d-41e0-9984-792f7c9a7c1c
 
 ## 9. Setup & Operating Instructions
 
+### Hardware & Firmware Setup
 1. Flash the latest MicroPython firmware onto the Raspberry Pi Pico W.
-2. Clone this repository and upload the `src/` directory to the Pico using Thonny or mpremote.
+2. Clone this repository and upload the `src/` directory to the Pico using Thonny or `mpremote`.
 3. Connect the hardware according to the Pin Mapping Table.
-4. Execute `src/main.py` to start the asynchronous operating loop.
-5. Press the push button to alternate between metric and imperial units.
+4. Execute `src/main.py` to start the main measurement and alert loop.
+5. Press the push button to alternate between metric (`cm`) and imperial (`in`) units.
+
+### Generating API Documentation (Sphinx)
+1. Install Sphinx and the Read the Docs theme from the repository root:
+   ```bash
+   pip install -r requirements.txt
+   ```
+2. Build the HTML documentation locally:
+   ```bash
+   python -m sphinx -b html docs docs/_build/html
+   ```
+3. Open `docs/_build/html/index.html` in any web browser to view the API reference.
