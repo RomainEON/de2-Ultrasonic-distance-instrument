@@ -150,13 +150,41 @@ The system relies on `uasyncio` to prevent blocking operations.
 
 ### Individual Components Testing
 
-| **HC-SR04 Ultrasonic** ([`test_ultrasonic.py`](tests/test_ultrasonic.py)) | **SH1106 OLED** ([`test_oled.py`](tests/test_oled.py)) | **8x8 LED Matrix** ([`test_matrix.py`](tests/test_matrix.py)) |
-| :---: | :---: | :---: |
-| *Video coming soon* | *Video coming soon* | *Video coming soon* |
+<p align="center">
+  
+https://github.com/user-attachments/assets/14a44d6f-5320-43a6-b37b-27157f2cd659
 
-| **Piezo Buzzer** ([`test_buzzer.py`](tests/test_buzzer.py)) | **Push Button** ([`test_button.py`](tests/test_button.py)) |
-| :---: | :---: |
-| *Video coming soon* | *Video coming soon* |
+  <em>HC-SR04 Ultrasonic</em>
+</p>
+
+<p align="center">
+
+https://github.com/user-attachments/assets/e9c9f03d-3f1d-4a4a-b550-298216ddd5a8
+
+  <em>SH1106 OLED</em>
+</p>
+
+
+<p align="center">
+
+https://github.com/user-attachments/assets/9af57a46-35e8-4ce7-a8be-9f573f00501f
+
+  <em>8x8 LED Matrix</em>
+</p>
+
+<p align="center">
+
+https://github.com/user-attachments/assets/4441ce3a-06f8-432f-8dbb-42e638759c16
+
+  <em>Piezo Buzzer</em>
+</p>
+
+<p align="center">
+
+https://github.com/user-attachments/assets/f6bb3ee9-ad1d-4692-80b5-bbae6a95a00d
+
+  <em>Push Button</em>
+</p>
 
 ### Full System Integration Test
 
@@ -166,7 +194,7 @@ The system relies on `uasyncio` to prevent blocking operations.
 https://github.com/user-attachments/assets/05b2722d-cd5d-41e0-9984-792f7c9a7c1c
 
 
-  <em>Figure 2: Full system demonstration</em>
+  <em> Full system demonstration</em>
 </p>
 
 ---
