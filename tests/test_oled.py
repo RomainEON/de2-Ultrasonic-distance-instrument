@@ -13,7 +13,7 @@ def main():
     oled.rect(0, 20, 100, 20, 1)
     oled.text("I2C display", 4, 26)
     oled.rect(0, 40, 70, 20, 1)
-    oled.text("LAB n*6", 4, 46)
+    oled.text("Project", 4, 46)
     oled.hline(0, 62, 128, 1)
     oled.show()
 
