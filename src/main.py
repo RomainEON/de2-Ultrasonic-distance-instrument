@@ -108,7 +108,7 @@ def button_handler():
     Sets a global flag processed synchronously in the main loop to avoid
     blocking operations or race conditions within the interrupt context.
     """
-    print("Button pressed")
+    #print("Button pressed")
     global button_pressed
     button_pressed = True
 
