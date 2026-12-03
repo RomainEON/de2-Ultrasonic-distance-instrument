@@ -1,5 +1,7 @@
 # Ultrasonic Distance Instrument
 
+[![Sphinx Documentation](https://img.shields.io/badge/docs-Sphinx-blue.svg)](https://romaineon.github.io/de2-Ultrasonic-distance-instrument/)
+
 **Digital Electronics 2 Final Project**
 *Raspberry Pi Pico W MicroPython Implementation (Project #6)*
 
